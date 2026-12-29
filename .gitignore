@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/secrets.toml.example
+
+# Generated outputs and temporary files
+*.mp4
+*.pdf
+*.csv
+*.xlsx
+*.json
+*.tmp
+*.log
+tmp/
+temp/
+outputs/
+cache/
+
+# Do not commit runtime uploads or private data
+uploads/
+private_data/
+
+# OS files
+.DS_Store
+Thumbs.db
